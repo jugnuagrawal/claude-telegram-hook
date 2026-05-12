@@ -1,0 +1,31 @@
+{
+  "name": "telegram-hook",
+  "version": "1.0.0",
+  "description": "Small Telegram sender CLI for agent hooks",
+  "main": "index.js",
+  "bin": {
+    "telegram-hook": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg . --out-path dist",
+    "test": "node --check index.js"
+  },
+  "author": "Jugnu Agrawal",
+  "license": "MIT",
+  "pkg": {
+    "targets": [
+      "node22-macos-arm64",
+      "node22-linux-x64",
+      "node22-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
